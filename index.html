@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Medical Board Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="setup">
+    <h2>Enter Players</h2>
+    <div>
+      <input type="text" id="player1" placeholder="Player 1 Name">
+      <select id="topic1">
+        <option value="Cardiology">Cardiology</option>
+        <option value="Respiratory">Respiratory</option>
+        <option value="Renal">Renal</option>
+      </select>
+    </div>
+    <div>
+      <input type="text" id="player2" placeholder="Player 2 Name">
+      <select id="topic2">
+        <option value="Cardiology">Cardiology</option>
+        <option value="Respiratory">Respiratory</option>
+        <option value="Renal">Renal</option>
+      </select>
+    </div>
+    <div>
+      <input type="text" id="player3" placeholder="Player 3 Name">
+      <select id="topic3">
+        <option value="Cardiology">Cardiology</option>
+        <option value="Respiratory">Respiratory</option>
+        <option value="Renal">Renal</option>
+      </select>
+    </div>
+    <div>
+      <input type="text" id="player4" placeholder="Player 4 Name">
+      <select id="topic4">
+        <option value="Cardiology">Cardiology</option>
+        <option value="Respiratory">Respiratory</option>
+        <option value="Renal">Renal</option>
+      </select>
+    </div>
+    <button id="startGame">Start Game</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <h2 id="currentPlayer"></h2>
+    <div id="board"></div>
+    <div id="questionArea"></div>
+    <div id="pushbackArea" style="display:none;"></div>
+    <div id="scoreboard"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
